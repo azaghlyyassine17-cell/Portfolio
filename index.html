@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Portfolio professionnel de Yassine Azaghly, diplômé en Intelligence Artificielle et Ingénierie Logicielle."
+    />
+    <meta name="author" content="Yassine Azaghly" />
+    <meta name="theme-color" content="#080d1b" />
+
+    <title>Yassine Azaghly | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
+  </head>
+
+  <body>
+    <canvas id="fond" aria-hidden="true"></canvas>
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container navbar">
+        <a href="#accueil" class="logo"> AzaGhly<span>.</span> </a>
+
+        <button
+          id="menu"
+          class="menu-btn"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav id="navigation">
+          <a href="#accueil">Accueil</a>
+          <a href="#profil">Profil</a>
+          <a href="#competences">Compétences</a>
+          <a href="#projets">Projets</a>
+          <a href="#formation">Formation</a>
+          <a href="#langues">Langues</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            id="theme-toggle"
+            class="theme-btn"
+            aria-label="Activer le mode clair"
+            title="Changer le thème"
+          >
+            ☀
+          </button>
+
+          <a href="#contact" class="btn btn-small"> Me contacter </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="accueil">
+        <div class="container hero-content">
+          <div class="hero-text reveal">
+            <span class="badge">
+              <span class="status-dot"></span>
+              Bienvenue sur mon portfolio
+            </span>
+
+            <h1>
+              Bonjour, je suis
+              <span class="gradient-text"> Yassine Azaghly </span>
+            </h1>
+
+            <h2>Diplômé en IA et Ingénierie Logicielle</h2>
+
+            <p class="hero-description">
+              Passionné par l'Intelligence Artificielle, le Machine Learning et
+              le développement d'applications. J'aime apprendre, résoudre des
+              problèmes et transformer des idées en solutions concrètes.
+            </p>
+
+            <div class="speciality">
+              Je m'intéresse particulièrement à
+              <span id="typed">Machine Learning</span>
+              <span class="cursor">|</span>
+            </div>
+
+            <div class="hero-buttons">
+              <a href="#projets" class="btn btn-primary">
+                Découvrir mes projets
+                <span>→</span>
+              </a>
+
+              <a
+                href="images/CV_Yassine.Azaghly_IT.pdf"
+                class="btn btn-outline"
+                download
+              >
+                Télécharger mon CV
+                <span>↓</span>
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <a
+                href="https://github.com/azaghlyyassine17-cell"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub ↗
+              </a>
+
+              <a href="mailto:yassineazaghly@gmail.com"> Email ↗ </a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="photo-wrapper">
+              <div class="photo-glow"></div>
+
+              <div class="photo">
+                <span class="photo-placeholder">YA</span>
+
+                <img
+                  src="images/yassine_photo.jpeg"
+                  alt="Photo de Yassine Azaghly"
+                  onerror="this.style.display = 'none'"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="#profil" class="scroll-down">
+          <span>Défiler</span>
+          ↓
+        </a>
+      </section>
+
+      <!-- PROFIL -->
+      <section class="section" id="profil">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label">QUI SUIS-JE ?</span>
+            <h2>À propos de <span>moi</span></h2>
+            <p>Découvrez mon parcours et mes domaines d'intérêt.</p>
+          </div>
+
+          <div class="about-content reveal">
+            <div class="about-text">
+              <h3>Un profil passionné par la technologie</h3>
+
+              <p>
+                Jeune diplômé en Intelligence Artificielle et Ingénierie
+                Logicielle de la Faculté Polydisciplinaire d'Ouarzazate.
+              </p>
+
+              <p>
+                Passionné par le développement d'applications et les nouvelles
+                technologies, je possède des bases en développement web, bases
+                de données et Machine Learning.
+              </p>
+
+              <p>
+                Sérieux, motivé et curieux, je souhaite intégrer un
+                environnement professionnel stimulant où je pourrai contribuer,
+                apprendre et évoluer.
+              </p>
+            </div>
+
+            <div class="about-stats">
+              <div class="stat-card">
+                <span class="stat-icon">🎓</span>
+                <strong>IAIL</strong>
+                <small>Formation universitaire</small>
+              </div>
+
+              <div class="stat-card">
+                <span class="stat-icon">💻</span>
+                <strong>Python</strong>
+                <small>Programmation</small>
+              </div>
+
+              <div class="stat-card">
+                <span class="stat-icon">🤖</span>
+                <strong>Machine Learning</strong>
+                <small>Intelligence artificielle</small>
+              </div>
+
+              <div class="stat-card">
+                <span class="stat-icon">🌐</span>
+                <strong>Django</strong>
+                <small>Développement Web</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPETENCES -->
+      <section class="section section-alt" id="competences">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label">MON SAVOIR-FAIRE</span>
+            <h2>Mes <span>compétences</span></h2>
+            <p>Les technologies et outils que j'utilise.</p>
+          </div>
+
+          <div class="grid">
+            <article class="card reveal">
+              <div class="card-icon">⌨</div>
+              <h3>Programmation</h3>
+              <p>Python · SQL · JavaScript · C</p>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-icon">🌐</div>
+              <h3>Développement Web</h3>
+              <p>HTML · CSS · JavaScript · Django</p>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-icon">🤖</div>
+              <h3>Intelligence Artificielle</h3>
+              <p>Préparation des données · Classification · Machine Learning</p>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-icon">🗄</div>
+              <h3>Bases de données</h3>
+              <p>MySQL · SQL · Modélisation relationnelle</p>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-icon">🛠</div>
+              <h3>Outils de développement</h3>
+              <p>Git · GitHub · VS Code · Anaconda · Jupyter Notebook</p>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-icon">📐</div>
+              <h3>Modélisation et systèmes</h3>
+              <p>UML · Windows · Linux (bases)</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJETS -->
+      <section class="section" id="projets">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label">MES RÉALISATIONS</span>
+            <h2>Mes <span>projets</span></h2>
+            <p>Quelques travaux académiques et projets personnels.</p>
+          </div>
+
+          <div class="grid projects-grid">
+            <article class="card project-card reveal">
+              <div class="project-number">01</div>
+              <span class="project-category">DATA SCIENCE</span>
+              <h3>Analyse du dataset Titanic</h3>
+              <p>
+                Exploration, nettoyage et prétraitement des données, puis
+                préparation pour des modèles de prédiction.
+              </p>
+              <div class="tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Scikit-learn</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/azaghly/TP_apprentissage_automatique/blob/main/TP_1/Pretraitement_TitanicDataset.ipynb"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir le projet GitHub ↗
+              </a>
+            </article>
+
+            <article class="card project-card reveal">
+              <div class="project-number">02</div>
+              <span class="project-category">NLP</span>
+              <h3>Classification de textes</h3>
+              <p>
+                Projet de Machine Learning consacré à la préparation des textes
+                et à leur classification automatique.
+              </p>
+              <div class="tags">
+                <span>Python</span>
+                <span>NLP</span>
+                <span>Machine Learning</span>
+              </div>
+            </article>
+
+            <article class="card project-card reveal">
+              <div class="project-number">03</div>
+              <span class="project-category">COMPUTER VISION</span>
+              <h3>Classification d'images</h3>
+              <p>
+                Étude et comparaison de descripteurs d'images pour la
+                classification des chiens et des chats.
+              </p>
+              <div class="tags">
+                <span>OpenCV</span>
+                <span>HOG</span>
+                <span>LBP</span>
+                <span>SIFT</span>
+                <span>ORB</span>
+              </div>
+            </article>
+
+            <article class="card project-card reveal">
+              <div class="project-number">04</div>
+              <span class="project-category">MACHINE LEARNING</span>
+              <h3>Classification avec Perceptron</h3>
+              <p>
+                Implémentation et étude d'un algorithme de classification
+                binaire.
+              </p>
+              <div class="tags">
+                <span>Python</span>
+                <span>Perceptron</span>
+                <span>Classification</span>
+              </div>
+            </article>
+
+            <article class="card project-card reveal">
+              <div class="project-number">05</div>
+              <span class="project-category">DÉVELOPPEMENT WEB</span>
+              <h3>Application Web Django</h3>
+              <p>
+                Développement d'une application web avec gestion des
+                utilisateurs, des données et interface d'administration.
+              </p>
+              <div class="tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>SQL</span>
+              </div>
+            </article>
+
+            <article class="card project-card reveal">
+              <div class="project-number">06</div>
+              <span class="project-category">BASES DE DONNÉES</span>
+              <h3>Base de données MySQL</h3>
+              <p>Conception et gestion de bases de données relationnelles.</p>
+              <div class="tags">
+                <span>MySQL</span>
+                <span>SQL</span>
+              </div>
+            </article>
+
+            <article class="card project-card reveal">
+              <div class="project-number">07</div>
+              <span class="project-category">DÉVELOPPEMENT WEB</span>
+              <h3>Site Web Statique</h3>
+              <p>
+                Création d'un site web responsive avec une structure HTML et une
+                mise en forme CSS.
+              </p>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMATION -->
+      <section class="section section-alt" id="formation">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label">MON PARCOURS</span>
+            <h2>Formation <span>académique</span></h2>
+            <p>Mon parcours universitaire et scolaire.</p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-date">2023 – 2026</span>
+                <h3>Licence IAIL</h3>
+                <h4>Intelligence Artificielle et Ingénierie Logicielle</h4>
+                <p>Faculté Polydisciplinaire d'Ouarzazate</p>
+                <span class="mention">Mention : Assez bien</span>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-date">2022 – 2023</span>
+                <h3>Baccalauréat</h3>
+                <h4>Sciences expérimentales – Sciences physiques</h4>
+                <p>Lycée Moulay Abdellah Ben Hssain, Taghzoute N'Ait Atta</p>
+                <span class="mention">Mention : Assez bien</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- LANGUES -->
+      <section class="section" id="langues">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label">COMMUNICATION</span>
+            <h2>Mes <span>langues</span></h2>
+            <p>Mes niveaux linguistiques.</p>
+          </div>
+
+          <div class="grid languages-grid">
+            <article class="card language-card reveal">
+              <h3>Tamazight</h3>
+              <span class="language-level">Très bon niveau</span>
+              <div class="level-bar"><span style="width: 100%"></span></div>
+            </article>
+
+            <article class="card language-card reveal">
+              <h3>Arabe</h3>
+              <span class="language-level">Très bon niveau</span>
+              <div class="level-bar"><span style="width: 80%"></span></div>
+            </article>
+
+            <article class="card language-card reveal">
+              <h3>Français</h3>
+              <span class="language-level">Bon niveau</span>
+              <div class="level-bar"><span style="width: 60%"></span></div>
+            </article>
+
+            <article class="card language-card reveal">
+              <h3>Anglais</h3>
+              <span class="language-level">Niveau intermédiaire</span>
+              <div class="level-bar"><span style="width: 40%"></span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section section-alt" id="contact">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label">RESTONS EN CONTACT</span>
+            <h2>Me <span>contacter</span></h2>
+            <p>
+              Disponible pour discuter d'opportunités professionnelles et de
+              projets intéressants.
+            </p>
+          </div>
+
+          <div class="contact-box reveal">
+            <div class="contact-item">
+              <span>✉</span>
+              <div>
+                <small>Email</small>
+                <a href="mailto:yassineazaghly@gmail.com">
+                  yassineazaghly@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span>☎</span>
+              <div>
+                <small>Téléphone</small>
+                <a href="tel:+212701724167"> +212 701 724 167 </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span>⌖</span>
+              <div>
+                <small>Localisation</small>
+                <p>Tinghir, Maroc</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span>↗</span>
+              <div>
+                <small>Disponibilité</small>
+                <p>Stage / Emploi · Mobilité : Maroc</p>
+              </div>
+            </div>
+
+            <a
+              href="mailto:yassineazaghly@gmail.com"
+              class="btn btn-primary contact-cta"
+            >
+              Envoyer un message →
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <a href="#accueil" class="logo"> YASSINE<span>.</span> </a>
+
+        <p>© <span id="annee"></span> Yassine Azaghly. Tous droits réservés.</p>
+
+        <div class="footer-links">
+          <a
+            href="https://github.com/azaghly"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a href="mailto:yassineazaghly@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Retour en haut">↑</button>
+  </body>
+</html>
